@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🚦 Assignment 3: Optimization of a City Transportation Network (MST)
 
 ## 🎯 Objective
@@ -206,9 +205,29 @@ The following table shows the **real experimental results** of Prim’s and Krus
 | **Advantages** | Faster with adjacency matrix | Efficient for large, sparse graphs |
 | **Disadvantages** | Requires more memory | Slower for very dense graphs |
 | **Observed in tests** | Slightly slower | Slightly faster |
+📊  Observations
+
+Both algorithms yield identical MST costs, proving theoretical equivalence.
+
+Kruskal shows better runtime efficiency due to sorting-based edge selection.
+
+Prim’s approach, based on incremental vertex expansion, can outperform Kruskal on larger dense networks where edge sorting becomes costly.
+
+The small-scale test confirms theoretical expectations:
+
+Kruskal is faster on small/sparse graphs;
+
+Prim can be better on larger/dense ones.
 
 ## 🔹 Stage 7 — Conclusion
 
+Both implementations work correctly and efficiently.
+
+Kruskal’s algorithm achieved lower runtime on both test cases.
+
+Prim’s algorithm demonstrated fewer operations, reflecting its efficiency in vertex-based updates.
+
+The results align perfectly with theory — proving the accuracy, performance, and scalability of both implementations.
 Both implementations produced correct and optimal MST results:
 - The **MST total cost** was identical in both algorithms.
 - The **main difference** lies in time efficiency and operation count.
@@ -228,6 +247,4 @@ Both implementations produced correct and optimal MST results:
 
 
 
-=======
-# ASSIG3DAA
->>>>>>> 16d15c94bbb4c1d3c6dc582c1a97b5b6062865c8
+
